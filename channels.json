@@ -9,10 +9,18 @@
   "ads": {
     "enable_ads": true,
     "open_on_start": true,
+
     "inter_every": 2,
-    
+    "app_open_every": 1,
+    "app_open_min_launches": 3,
+    "fullscreen_gap_sec": 60,
+
     "native_enabled": true,
     "native_every": 4,
+    "native_home": false,
+    "native_home_every": 0,
+
+    "banner_reload_every_sec": 0,
 
     "native_admob": "",
     "native_fb": "",
@@ -35,14 +43,13 @@
       "banner_size": "BANNER",
       "banner_position": "bottom",
 
-      
       "ad_units": {
         "banner": "mhnxn9me3x0dcbj3",
         "interstitial": "gdwvtlvq333vyxdm",
         "native": "DefaultNative",
         "rewarded": "DefaultRewarded"
       },
-      
+
       "mediation": {
         "admob": {
           "banner": "",
