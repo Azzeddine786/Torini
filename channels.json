@@ -1,26 +1,51 @@
 {
-  "version": "2026.3.1",
-  "last_updated": "2026-03-01",
-  "update_message": "ترتيب الإعلانات: AdMob → Facebook → IronSource ❤️",
+  "version": "2026.12.3",
+  "last_updated": "2026-12-03",
+  "update_message": "LevelPlay مزايدة (AdMob + Meta) + AdMob App Open ❤️",
   "total_channels": 11,
   "author": "Morocco TV App",
   "website": "https://moroccotv.app",
 
   "ads": {
     "enable_ads": true,
-    "open_on_start": true,
+    "admob_enabled": true,
+    "facebook_enabled": false,
 
-    "inter_every": 2,
+    "config_version": "2026.12.03",
+    "config_refresh_min": 5,
+
+    "open_on_start": true,
+    "app_open_enabled": true,
+    "app_open_on_cold_start": true,
+    "app_open_on_foreground": true,
     "app_open_every": 1,
-    "app_open_min_launches": 3,
-    "fullscreen_gap_sec": 60,
+    "app_open_min_launches": 2,
+    "app_open_min_background_sec": 60,
+    "app_open_cooldown_sec": 240,
+    "app_open_max_per_session": 3,
+    "app_open_max_per_day": 8,
+    "app_open_expiry_hours": 4,
+    "app_open_cold_start_wait_ms": 4000,
+    "app_open_excluded_activities": ["SplashActivity", "PlayerActivity"],
+
+    "inter_enabled": true,
+    "inter_every": 3,
+    "inter_skip_first": 2,
+    "inter_max_per_session": 4,
+    "inter_max_per_day": 10,
+    "fullscreen_gap_sec": 90,
+
+    "banner_enabled": true,
+    "banner_reload_every_sec": 0,
 
     "native_enabled": true,
-    "native_every": 4,
+    "native_every": 6,
+    "native_max_per_list": 2,
     "native_home": false,
     "native_home_every": 0,
 
-    "banner_reload_every_sec": 0,
+    "max_ad_content_rating": "T",
+    "test_device_ids": [],
 
     "native_admob": "",
     "native_fb": "",
@@ -51,27 +76,16 @@
       },
 
       "mediation": {
-        "admob": {
-          "banner": "",
-          "interstitial": "",
-          "native": "",
-          "rewarded": "",
-          "app_open": ""
-        },
-        "facebook": {
-          "banner": "",
-          "interstitial": "",
-          "native": "",
-          "rewarded": ""
-        }
+        "admob": { "banner": "", "interstitial": "", "native": "", "rewarded": "", "app_open": "" },
+        "facebook": { "banner": "", "interstitial": "", "native": "", "rewarded": "" }
       }
     },
 
     "ad_priority": {
-      "interstitial": ["admob", "facebook", "ironsource"],
-      "banner": ["admob", "facebook", "ironsource"],
-      "native": ["admob", "facebook", "ironsource"],
-      "rewarded": ["admob", "ironsource"]
+      "interstitial": ["ironsource"],
+      "banner": ["ironsource"],
+      "native": ["ironsource"],
+      "rewarded": ["ironsource"]
     }
   },
 
@@ -93,7 +107,7 @@
       "name_ar": "الأولى",
       "name_fr": "Al Oula",
       "logo": "aloula",
-      "stream_url":"https://www.elahmad.ru/tv/mobiletv/glarb.php?id=aloula1",
+      "stream_url": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=aloula1",
       "web_url": "https://snrt.player.easybroadcast.io/events/73_aloula_w1dqfwm",
       "category": "مغربية",
       "is_snrt": true,
