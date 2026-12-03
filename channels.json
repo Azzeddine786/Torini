@@ -29,8 +29,8 @@
     "app_open_excluded_activities": ["SplashActivity", "PlayerActivity"],
 
     "inter_enabled": true,
-    "inter_every": 3,
-    "inter_skip_first": 2,
+    "inter_every": 2,
+    "inter_skip_first": 1,
     "inter_max_per_session": 4,
     "inter_max_per_day": 10,
     "fullscreen_gap_sec": 30,
