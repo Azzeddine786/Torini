@@ -29,11 +29,11 @@
     "app_open_excluded_activities": ["SplashActivity", "PlayerActivity"],
 
     "inter_enabled": true,
-    "inter_every": 2,
-    "inter_skip_first": 1,
-    "inter_max_per_session": 4,
-    "inter_max_per_day": 10,
-    "fullscreen_gap_sec": 30,
+   "inter_every": 3,
+"inter_skip_first": 0,
+"inter_max_per_session": 0,
+"inter_max_per_day": 0,
+"fullscreen_gap_sec": 30,
 
     "banner_enabled": true,
     "banner_reload_every_sec": 0,
