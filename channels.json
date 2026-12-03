@@ -33,13 +33,13 @@
     "inter_skip_first": 2,
     "inter_max_per_session": 4,
     "inter_max_per_day": 10,
-    "fullscreen_gap_sec": 90,
+    "fullscreen_gap_sec": 30,
 
     "banner_enabled": true,
     "banner_reload_every_sec": 0,
 
     "native_enabled": true,
-    "native_every": 6,
+    "native_every": 5,
     "native_max_per_list": 2,
     "native_home": false,
     "native_home_every": 0,
