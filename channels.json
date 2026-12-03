@@ -1,7 +1,7 @@
 {
   "version": "2026.12.3",
   "last_updated": "2026-12-03",
-  "update_message": "LevelPlay مزايدة (AdMob + Meta) + AdMob App Open ❤️",
+  "update_message": "LevelPlay مزايدة (AdMob + Meta) + AdMob App Open ❤️ - نسخة محسّنة للربح",
   "total_channels": 11,
   "author": "Morocco TV App",
   "website": "https://moroccotv.app",
@@ -9,7 +9,7 @@
   "ads": {
     "enable_ads": true,
     "admob_enabled": true,
-    "facebook_enabled": false,
+    "facebook_enabled": true,
 
     "config_version": "2026.12.03",
     "config_refresh_min": 5,
@@ -18,31 +18,31 @@
     "app_open_enabled": true,
     "app_open_on_cold_start": true,
     "app_open_on_foreground": true,
-    "app_open_every": 1,
+    "app_open_every": 2,
     "app_open_min_launches": 2,
-    "app_open_min_background_sec": 60,
-    "app_open_cooldown_sec": 240,
-    "app_open_max_per_session": 3,
-    "app_open_max_per_day": 8,
+    "app_open_min_background_sec": 90,
+    "app_open_cooldown_sec": 300,
+    "app_open_max_per_session": 2,
+    "app_open_max_per_day": 4,
     "app_open_expiry_hours": 4,
-    "app_open_cold_start_wait_ms": 4000,
+    "app_open_cold_start_wait_ms": 2000,
     "app_open_excluded_activities": ["SplashActivity", "PlayerActivity"],
 
     "inter_enabled": true,
-    "inter_every": 3,
+    "inter_every": 4,
     "inter_skip_first": 0,
     "inter_max_per_session": 0,
     "inter_max_per_day": 0,
-    "inter_on_channel_open": true,
+    "inter_on_channel_open": false,
     "inter_on_epg_click": true,
-    "fullscreen_gap_sec": 30,
+    "fullscreen_gap_sec": 45,
 
     "banner_enabled": true,
-    "banner_reload_every_sec": 0,
+    "banner_reload_every_sec": 60,
 
     "native_enabled": true,
-    "native_every": 5,
-    "native_max_per_list": 2,
+    "native_every": 6,
+    "native_max_per_list": 1,
     "native_home": false,
     "native_home_every": 0,
 
@@ -67,7 +67,7 @@
       "rewarded_enabled": false,
       "native_enabled": true,
       "test_mode": false,
-      "banner_size": "BANNER",
+      "banner_size": "ADAPTIVE_BANNER",
       "banner_position": "bottom",
 
       "ad_units": {
@@ -78,8 +78,19 @@
       },
 
       "mediation": {
-        "admob": { "banner": "", "interstitial": "", "native": "", "rewarded": "", "app_open": "" },
-        "facebook": { "banner": "", "interstitial": "", "native": "", "rewarded": "" }
+        "admob": {
+          "banner": "",
+          "interstitial": "",
+          "native": "",
+          "rewarded": "",
+          "app_open": ""
+        },
+        "facebook": {
+          "banner": "",
+          "interstitial": "",
+          "native": "",
+          "rewarded": ""
+        }
       }
     },
 
@@ -158,7 +169,7 @@
       "name_fr": "Tamazight TV",
       "logo": "tamazight",
       "stream_url": "https://cdn.live.easybroadcast.io/abr_corp/73_tamazight_tccybxt/playlist_dvr.m3u8?token=j8OgObpEYCI5An_W3rimEexxE0g7V3yTQoMM8Pg9pw8&expires=1794521724&token_path=%2Fabr_corp%2F73_tamazight_tccybxt",
-      "web_url": "https://snrt.player.easybroadcast.io/events/73_assadissa_7b7u5n1",
+      "web_url": "https://snrt.player.easybroadcast.io/events/73_tamazight_tccybxt",
       "category": "مغربية",
       "is_snrt": true,
       "is_active": true,
