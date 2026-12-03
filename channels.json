@@ -29,11 +29,13 @@
     "app_open_excluded_activities": ["SplashActivity", "PlayerActivity"],
 
     "inter_enabled": true,
-   "inter_every": 3,
-"inter_skip_first": 0,
-"inter_max_per_session": 0,
-"inter_max_per_day": 0,
-"fullscreen_gap_sec": 30,
+    "inter_every": 3,
+    "inter_skip_first": 0,
+    "inter_max_per_session": 0,
+    "inter_max_per_day": 0,
+    "inter_on_channel_open": true,
+    "inter_on_epg_click": true,
+    "fullscreen_gap_sec": 30,
 
     "banner_enabled": true,
     "banner_reload_every_sec": 0,
@@ -52,7 +54,7 @@
 
     "admob_banner": "",
     "admob_inter": "",
-    "admob_open": "ca-app-pub-6369463662612526/6357363975",
+    "admob_open": "ca-app-pub-6369463662612526/4799388659",
 
     "fb_banner": "",
     "fb_inter": "",
