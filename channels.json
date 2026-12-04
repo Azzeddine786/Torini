@@ -33,7 +33,7 @@
     "inter_skip_first": 0,
     "inter_max_per_session": 0,
     "inter_max_per_day": 0,
-    "inter_on_channel_open": false,
+    "inter_on_channel_open": true,
     "inter_on_epg_click": true,
     "fullscreen_gap_sec": 45,
 
