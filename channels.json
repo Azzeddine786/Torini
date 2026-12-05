@@ -67,14 +67,13 @@
       "banner_size_v2": "ADAPTIVE",
       "banner_position": "bottom",
       "ad_units": {
+          "banner": "mhnxn9me3x0dcbj3",
+        "interstitial": "gdwvtlvq333vyxdm"
         "banner": "DefaultBanner",
         "interstitial": "DefaultInterstitial",
         "native": "DefaultNative",
         "rewarded": "DefaultRewarded"
-      },
-      "ad_unit_ids": {
-        "banner": "mhnxn9me3x0dcbj3",
-        "interstitial": "gdwvtlvq333vyxdm"
+
       },
       "mediation": {
         "admob": {
