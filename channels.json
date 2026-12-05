@@ -1,64 +1,60 @@
 {
-  "version": "2026.12.3",
-  "last_updated": "2026-12-03",
-  "update_message": "LevelPlay مزايدة (AdMob + Meta) + AdMob App Open ❤️ - نسخة محسّنة للربح",
+  "version": "2026.12.5",
+  "last_updated": "2026-12-05",
+  "update_message": "تحسين تجربة المشاهدة ❤️",
   "total_channels": 11,
   "author": "Morocco TV App",
   "website": "https://moroccotv.app",
-
   "ads": {
     "enable_ads": true,
-    "admob_enabled": true,
-    "facebook_enabled": true,
-
-    "config_version": "2026.12.03",
-    "config_refresh_min": 5,
-
+    "banner_enabled": true,
     "open_on_start": true,
+    "open_min_interval_min": 240,
+    "open_skip_first_launches": 2,
+    "inter_every": 3,
+    "inter_skip_first": 1,
+    "inter_min_interval_sec": 60,
+    "inter_max_per_session": 8,
+    "native_enabled": true,
+    "native_every": 5,
+    "native_max_per_screen": 2,
+    "admob_enabled": true,
+    "facebook_enabled": false,
+    "config_version": "2026.12.05",
+    "config_refresh_min": 5,
     "app_open_enabled": true,
     "app_open_on_cold_start": true,
     "app_open_on_foreground": true,
-    "app_open_every": 2,
+    "app_open_every": 1,
     "app_open_min_launches": 2,
-    "app_open_min_background_sec": 90,
-    "app_open_cooldown_sec": 300,
-    "app_open_max_per_session": 2,
-    "app_open_max_per_day": 4,
+    "app_open_min_background_sec": 60,
+    "app_open_cooldown_sec": 240,
+    "app_open_max_per_session": 3,
+    "app_open_max_per_day": 6,
     "app_open_expiry_hours": 4,
-    "app_open_cold_start_wait_ms": 2000,
-    "app_open_excluded_activities": ["SplashActivity", "PlayerActivity"],
-
+    "app_open_cold_start_wait_ms": 4000,
+    "app_open_excluded_activities": [
+      "SplashActivity",
+      "PlayerActivity"
+    ],
     "inter_enabled": true,
-    "inter_every": 2,
-    "inter_skip_first": 0,
-    "inter_max_per_session": 0,
-    "inter_max_per_day": 0,
+    "inter_max_per_day": 20,
     "inter_on_channel_open": true,
     "inter_on_epg_click": true,
     "fullscreen_gap_sec": 45,
-
-    "banner_enabled": true,
-    "banner_reload_every_sec": 60,
-
-    "native_enabled": true,
-    "native_every": 5,
-    "native_max_per_list": 1,
+    "banner_reload_every_sec": 0,
+    "native_max_per_list": 2,
     "native_home": false,
     "native_home_every": 0,
-
     "max_ad_content_rating": "T",
     "test_device_ids": [],
-
     "native_admob": "",
     "native_fb": "",
-
     "admob_banner": "",
     "admob_inter": "",
     "admob_open": "ca-app-pub-6369463662612526/6357363975",
-
     "fb_banner": "",
     "fb_inter": "",
-
     "ironsource": {
       "enabled": true,
       "app_key": "2562543d5",
@@ -67,18 +63,19 @@
       "rewarded_enabled": false,
       "native_enabled": true,
       "test_mode": false,
-      "banner_size": "ADAPTIVE_BANNER",
+      "banner_size": "BANNER",
+      "banner_size_v2": "ADAPTIVE",
       "banner_position": "bottom",
-
       "ad_units": {
         "banner": "DefaultBanner",
         "interstitial": "DefaultInterstitial",
-        "banner": "mhnxn9me3x0dcbj3",
-        "interstitial": "gdwvtlvq333vyxdm",
         "native": "DefaultNative",
         "rewarded": "DefaultRewarded"
       },
-
+      "ad_unit_ids": {
+        "banner": "mhnxn9me3x0dcbj3",
+        "interstitial": "gdwvtlvq333vyxdm"
+      },
       "mediation": {
         "admob": {
           "banner": "",
@@ -95,15 +92,21 @@
         }
       }
     },
-
     "ad_priority": {
-      "interstitial": ["ironsource"],
-      "banner": ["ironsource"],
-      "native": ["ironsource"],
-      "rewarded": ["ironsource"]
+      "interstitial": [
+        "ironsource"
+      ],
+      "banner": [
+        "ironsource"
+      ],
+      "native": [
+        "ironsource"
+      ],
+      "rewarded": [
+        "ironsource"
+      ]
     }
   },
-
   "channels": [
     {
       "id": "channel_005",
