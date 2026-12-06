@@ -1,241 +1,244 @@
 {
-"version": "2026.12.3",
-"last_updated": "2026-12-03",
-"update_message": "LevelPlay مزايدة (AdMob + Meta) + AdMob App Open ❤️ - نسخة محسّنة للربح",
-"total_channels": 11,
-"author": "Morocco TV App",
-"website": "https://moroccotv.app",
-
-"ads": {
-"enable_ads": true,
-"admob_enabled": true,
-"facebook_enabled": true,
-
-"config_version": "2026.12.03",
-"config_refresh_min": 5,
-
-"open_on_start": true,
-"app_open_enabled": true,
-"app_open_on_cold_start": true,
-"app_open_on_foreground": true,
-"app_open_every": 2,
-"app_open_min_launches": 2,
-"app_open_min_background_sec": 90,
-"app_open_cooldown_sec": 300,
-"app_open_max_per_session": 2,
-"app_open_max_per_day": 4,
-"app_open_expiry_hours": 4,
-"app_open_cold_start_wait_ms": 2000,
-"app_open_excluded_activities": ["SplashActivity", "PlayerActivity"],
-
-"inter_enabled": true,
-"inter_every": 2,
-"inter_skip_first": 0,
-"inter_max_per_session": 0,
-"inter_max_per_day": 0,
-"inter_on_channel_open": true,
-"inter_on_epg_click": true,
-"fullscreen_gap_sec": 45,
-
-"banner_enabled": true,
-"banner_reload_every_sec": 60,
-
-"native_enabled": true,
-"native_every": 5,
-"native_max_per_list": 1,
-"native_home": false,
-"native_home_every": 0,
-
-"max_ad_content_rating": "T",
-"test_device_ids": [],
-
-"native_admob": "",
-"native_fb": "",
-
-"admob_banner": "",
-"admob_inter": "",
-"admob_open": "ca-app-pub-6369463662612526/6357363975",
-
-"fb_banner": "",
-"fb_inter": "",
-
-"ironsource": {
-"enabled": true,
-"app_key": "2562543d5",
-"banner_enabled": true,
-"interstitial_enabled": true,
-"rewarded_enabled": false,
-"native_enabled": true,
-"test_mode": false,
-"banner_size": "ADAPTIVE_BANNER",
-"banner_position": "bottom",
-
-"ad_units": {
-"banner": "DefaultBanner",
-"interstitial": "DefaultInterstitial",
-"banner": "mhnxn9me3x0dcbj3",
-"interstitial": "gdwvtlvq333vyxdm",
-"native": "DefaultNative",
-"rewarded": "DefaultRewarded"
-},
-
-"mediation": {
-"admob": {
-"banner": "",
-"interstitial": "",
-"native": "",
-"rewarded": "",
-"app_open": ""
-},
-"facebook": {
-"banner": "",
-"interstitial": "",
-"native": "",
-"rewarded": ""
-}
-}
-},
-
-"ad_priority": {
-"interstitial": ["ironsource"],
-"banner": ["ironsource"],
-"native": ["ironsource"],
-"rewarded": ["ironsource"]
-}
-},
-
-"channels": [
-{
-"id": "channel_005",
-"name_ar": "السادسة",
-"name_fr": "Assadissa",
-"logo": "assadissa",
-"stream_url": "https://archive.org/serve/player2_announcement-1_202611/player2_announcement-1.mp4",
-"web_url": "https://snrt.player.easybroadcast.io/events/73_assadissa_7b7u5n1",
-"category": "مغربية",
-"is_snrt": true,
-"is_active": true,
-"order": 1
-},
-{
-"id": "channel_002",
-"name_ar": "الأولى",
-"name_fr": "Al Oula",
-"logo": "aloula",
-"stream_url": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=aloula1",
-"web_url": "https://snrt.player.easybroadcast.io/events/73_aloula_w1dqfwm",
-"category": "مغربية",
-"is_snrt": true,
-"is_active": true,
-"order": 2
-},
-{
-"id": "channel_003",
-"name_ar": "الرياضية",
-"name_fr": "Arryadia",
-"logo": "arryadia",
-"stream_url": "https://cdn.live.easybroadcast.io/abr_corp/73_arryadia_k2tgcj0/playlist_dvr.m3u8?token=dvX2egpyf6ww21fD9a_A2SWaIxEA4Z-OX1tCUUzGCDM&expires=1794521577&token_path=%2Fabr_corp%2F73_arryadia_k2tgcj0",
-"web_url": "https://snrt.player.easybroadcast.io/events/73_arryadia_k2tgcj0",
-"category": "رياضية",
-"is_snrt": true,
-"is_active": true,
-"order": 3
-},
-{
-"id": "channel_001",
-"name_ar": "المغربية",
-"name_fr": "Al Maghribia",
-"logo": "maghribia",
-"stream_url": "https://cdn.live.easybroadcast.io/abr_corp/73_almaghribia_83tz85q/playlist_dvr.m3u8?token=vgy_42PiYxLwgRqMEb_YxVW0euV1rCYe0_WbXeHMJrg&expires=1794521628&token_path=%2Fabr_corp%2F73_almaghribia_83tz85q",
-"web_url": "https://snrt.player.easybroadcast.io/events/73_almaghribia_83tz85q",
-"category": "مغربية",
-"is_snrt": true,
-"is_active": true,
-"order": 4
-},
-{
-"id": "channel_004",
-"name_ar": "2M",
-"name_fr": "Deux M",
-"logo": "m2",
-"stream_url": "https://d2qh3gh0k5vp3v.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-n6pess5lwbghr/2M_ES.m3u8",
-"web_url": "https://d2qh3gh0k5vp3v.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-n6pess5lwbghr/2M_ES.m3u8",
-"category": "مغربية",
-"is_snrt": false,
-"is_active": true,
-"order": 5
-},
-{
-"id": "channel_006",
-"name_ar": "الأمازيغية",
-"name_fr": "Tamazight TV",
-"logo": "tamazight",
-"stream_url": "https://cdn.live.easybroadcast.io/abr_corp/73_tamazight_tccybxt/playlist_dvr.m3u8?token=j8OgObpEYCI5An_W3rimEexxE0g7V3yTQoMM8Pg9pw8&expires=1794521724&token_path=%2Fabr_corp%2F73_tamazight_tccybxt",
-"web_url": "https://snrt.player.easybroadcast.io/events/73_tamazight_tccybxt",
-"category": "مغربية",
-"is_snrt": true,
-"is_active": true,
-"order": 6
-},
-{
-"id": "channel_007",
-"name_ar": "العيون",
-"name_fr": "Laayoune TV",
-"logo": "laayoune",
-"stream_url": "https://cdn.live.easybroadcast.io/abr_corp/73_laayoune_pgagr52/playlist_dvr.m3u8?token=HDljXh14-y3UlSadLh0zn3cL8-bAfnOTCdOkAVmdXyg&expires=1794521782&token_path=%2Fabr_corp%2F73_laayoune_pgagr52",
-"web_url": "https://snrt.player.easybroadcast.io/events/73_laayoune_pgagr52",
-"category": "جهوية",
-"is_snrt": true,
-"is_active": true,
-"order": 7
-},
-{
-"id": "channel_008",
-"name_ar": "أفلام",
-"name_fr": "Aflam TV",
-"logo": "aflam",
-"stream_url": "https://snrtlive.ma/fr/aflam",
-"web_url": "https://snrtlive.ma/fr/aflam",
-"category": "ترفيه",
-"is_snrt": true,
-"is_active": true,
-"order": 8
-},
-{
-"id": "channel_009",
-"name_ar": "Medi1TV",
-"name_fr": "Médi 1 TV",
-"logo": "Medi1",
-"stream_url": "https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-afrique_tm7tu45/playlist_dvr.m3u8",
-"web_url": "https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-afrique_tm7tu45/playlist_dvr.m3u8",
-"category": "أخبار",
-"is_snrt": false,
-"is_active": true,
-"order": 9
-},
-{
-"id": "channel_010",
-"name_ar": "M24",
-"name_fr": "M24 TV",
-"logo": "m24",
-"stream_url": "https://stream-lb.livemediama.com/m24maroc/hls/stream_0/playlist.m3u8",
-"web_url": "https://stream-lb.livemediama.com/m24maroc/hls/stream_0/playlist.m3u8",
-"category": "أخبار",
-"is_snrt": false,
-"is_active": true,
-"order": 10
-},
-{
-"id": "channel_011",
-"name_ar": "Tele Maroc",
-"name_fr": "Télé Maroc",
-"logo": "telemaroc",
-"stream_url": "https://customer-gllhkkbamkskdl1p.cloudflarestream.com/eyJhbGciOiJSUzI1NiIsImtpZCI6ImI3YmIwODNmMDhkNmQ5NWExZjIzZWE3ZWRhOWY4NTZhIn0.eyJzdWIiOiI0MzUxZWZmODEwYjAzNjJmODhhZGE0NWE0ZmZlMzI5MSIsImtpZCI6ImI3YmIwODNmMDhkNmQ5NWExZjIzZWE3ZWRhOWY4NTZhIiwiZXhwIjoxNzk0NTYyMDY2LCJhY2Nlc3NSdWxlcyI6W3sidHlwZSI6ImlwLmdlb2lwLmNvdW50cnkiLCJhY3Rpb24iOiJibG9jayIsImNvdW50cnkiOlsiUlUiLCJCWSJdfV19.Ju4e84HGMpmX1E-nK19LSphP5fCPQy2NZ40IYouT_D3D3uXqKzJSOqxn1hrI7m7d_ex9PB-LSQDv4UOCWh8iecTYYDDJwnUwI41LBI1hS0ugDZUH9l_bsWtQFp3beRgDCWTop11kJlIOF5gIQSUTMnbwHvsjBc0RnQNc-W7DDG6GaY0jlYsMoxxz16Y-d9cywbURPudAswD-L_1hsi_VYphcPflz6yDobq8VU8OnxF1gN1HgNp2lERyxqWpxKQtolMAxh5ucQ8lN-EF6SycrQS0HY_mkbsVU8gFvr3cPp3HbHS9o0y9_Vv3hL4C0fPopGzSyadTScaBU5bnpShO3gQ/manifest/video.m3u8?CMCD=cid%3D%221794518866677%22%2Cmtp%3D500%2Cot%3Dm%2Csf%3Dh%2Csid%3D%22fdff3617-abcb-4d44-912a-c559d2cc3aa0%22%2Csu",
-"web_url": "https://customer-gllhkkbamkskdl1p.cloudflarestream.com/eyJhbGciOiJSUzI1NiIsImtpZCI6ImI3YmIwODNmMDhkNmQ5NWExZjIzZWE3ZWRhOWY4NTZhIn0.eyJzdWIiOiI0MzUxZWZmODEwYjAzNjJmODhhZGE0NWE0ZmZlMzI5MSIsImtpZCI6ImI3YmIwODNmMDhkNmQ5NWExZjIzZWE3ZWRhOWY4NTZhIiwiZXhwIjoxNzk0NTYyMDY2LCJhY2Nlc3NSdWxlcyI6W3sidHlwZSI6ImlwLmdlb2lwLmNvdW50cnkiLCJhY3Rpb24iOiJibG9jayIsImNvdW50cnkiOlsiUlUiLCJCWSJdfV19.Ju4e84HGMpmX1E-nK19LSphP5fCPQy2NZ40IYouT_D3D3uXqKzJSOqxn1hrI7m7d_ex9PB-LSQDv4UOCWh8iecTYYDDJwnUwI41LBI1hS0ugDZUH9l_bsWtQFp3beRgDCWTop11kJlIOF5gIQSUTMnbwHvsjBc0RnQNc-W7DDG6GaY0jlYsMoxxz16Y-d9cywbURPudAswD-L_1hsi_VYphcPflz6yDobq8VU8OnxF1gN1HgNp2lERyxqWpxKQtolMAxh5ucQ8lN-EF6SycrQS0HY_mkbsVU8gFvr3cPp3HbHS9o0y9_Vv3hL4C0fPopGzSyadTScaBU5bnpShO3gQ/manifest/video.m3u8?CMCD=cid%3D%221794518866677%22%2Cmtp%3D500%2Cot%3Dm%2Csf%3Dh%2Csid%3D%22fdff3617-abcb-4d44-912a-c559d2cc3aa0%22%2Csu",
-"category": "مغربية",
-"is_snrt": false,
-"is_active": true,
-"order": 11
-}
- ]
+  "version": "2026.12.5",
+  "last_updated": "2026-12-05",
+  "update_message": "تحسين تجربة المشاهدة ❤️",
+  "total_channels": 11,
+  "author": "Morocco TV App",
+  "website": "https://moroccotv.app",
+  "ads": {
+    "enable_ads": true,
+    "banner_enabled": true,
+    "open_on_start": true,
+    "open_min_interval_min": 240,
+    "open_skip_first_launches": 2,
+    "inter_every": 3,
+    "inter_skip_first": 1,
+    "inter_min_interval_sec": 60,
+    "inter_max_per_session": 8,
+    "native_enabled": true,
+    "native_every": 5,
+    "native_max_per_screen": 2,
+    "admob_enabled": true,
+    "facebook_enabled": false,
+    "config_version": "2026.12.05",
+    "config_refresh_min": 5,
+    "app_open_enabled": true,
+    "app_open_on_cold_start": true,
+    "app_open_on_foreground": true,
+    "app_open_every": 1,
+    "app_open_min_launches": 2,
+    "app_open_min_background_sec": 60,
+    "app_open_cooldown_sec": 240,
+    "app_open_max_per_session": 3,
+    "app_open_max_per_day": 6,
+    "app_open_expiry_hours": 4,
+    "app_open_cold_start_wait_ms": 4000,
+    "app_open_excluded_activities": [
+      "SplashActivity",
+      "PlayerActivity"
+    ],
+    "inter_enabled": true,
+    "inter_max_per_day": 20,
+    "inter_on_channel_open": true,
+    "inter_on_epg_click": true,
+    "fullscreen_gap_sec": 45,
+    "banner_reload_every_sec": 0,
+    "native_max_per_list": 2,
+    "native_home": false,
+    "native_home_every": 0,
+    "max_ad_content_rating": "T",
+    "test_device_ids": [],
+    "native_admob": "",
+    "native_fb": "",
+    "admob_banner": "",
+    "admob_inter": "",
+    "admob_open": "ca-app-pub-6369463662612526/6357363975",
+    "fb_banner": "",
+    "fb_inter": "",
+    "ironsource": {
+      "enabled": true,
+      "app_key": "2562543d5",
+      "banner_enabled": true,
+      "interstitial_enabled": true,
+      "rewarded_enabled": false,
+      "native_enabled": true,
+      "test_mode": false,
+      "banner_size": "BANNER",
+      "banner_size_v2": "ADAPTIVE",
+      "banner_position": "bottom",
+      "ad_units": {
+        "banner": "DefaultBanner",
+        "interstitial": "DefaultInterstitial",
+        "native": "DefaultNative",
+        "rewarded": "DefaultRewarded"
+      },
+      "ad_unit_ids": {
+        "banner": "mhnxn9me3x0dcbj3",
+        "interstitial": "gdwvtlvq333vyxdm"
+      },
+      "mediation": {
+        "admob": {
+          "banner": "",
+          "interstitial": "",
+          "native": "",
+          "rewarded": "",
+          "app_open": ""
+        },
+        "facebook": {
+          "banner": "",
+          "interstitial": "",
+          "native": "",
+          "rewarded": ""
+        }
+      }
+    },
+    "ad_priority": {
+      "interstitial": [
+        "ironsource"
+      ],
+      "banner": [
+        "ironsource"
+      ],
+      "native": [
+        "ironsource"
+      ],
+      "rewarded": [
+        "ironsource"
+      ]
+    }
+  },
+  "channels": [
+    {
+      "id": "channel_005",
+      "name_ar": "السادسة",
+      "name_fr": "Assadissa",
+      "logo": "assadissa",
+      "stream_url": "https://archive.org/serve/player2_announcement-1_202611/player2_announcement-1.mp4",
+      "web_url": "https://snrt.player.easybroadcast.io/events/73_assadissa_7b7u5n1",
+      "category": "مغربية",
+      "is_snrt": true,
+      "is_active": true,
+      "order": 1
+    },
+    {
+      "id": "channel_002",
+      "name_ar": "الأولى",
+      "name_fr": "Al Oula",
+      "logo": "aloula",
+      "stream_url": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=aloula1",
+      "web_url": "https://snrt.player.easybroadcast.io/events/73_aloula_w1dqfwm",
+      "category": "مغربية",
+      "is_snrt": true,
+      "is_active": true,
+      "order": 2
+    },
+    {
+      "id": "channel_003",
+      "name_ar": "الرياضية",
+      "name_fr": "Arryadia",
+      "logo": "arryadia",
+      "stream_url": "https://cdn.live.easybroadcast.io/abr_corp/73_arryadia_k2tgcj0/playlist_dvr.m3u8?token=dvX2egpyf6ww21fD9a_A2SWaIxEA4Z-OX1tCUUzGCDM&expires=1794521577&token_path=%2Fabr_corp%2F73_arryadia_k2tgcj0",
+      "web_url": "https://snrt.player.easybroadcast.io/events/73_arryadia_k2tgcj0",
+      "category": "رياضية",
+      "is_snrt": true,
+      "is_active": true,
+      "order": 3
+    },
+    {
+      "id": "channel_001",
+      "name_ar": "المغربية",
+      "name_fr": "Al Maghribia",
+      "logo": "maghribia",
+      "stream_url": "https://cdn.live.easybroadcast.io/abr_corp/73_almaghribia_83tz85q/playlist_dvr.m3u8?token=vgy_42PiYxLwgRqMEb_YxVW0euV1rCYe0_WbXeHMJrg&expires=1794521628&token_path=%2Fabr_corp%2F73_almaghribia_83tz85q",
+      "web_url": "https://snrt.player.easybroadcast.io/events/73_almaghribia_83tz85q",
+      "category": "مغربية",
+      "is_snrt": true,
+      "is_active": true,
+      "order": 4
+    },
+    {
+      "id": "channel_004",
+      "name_ar": "2M",
+      "name_fr": "Deux M",
+      "logo": "m2",
+      "stream_url": "https://d2qh3gh0k5vp3v.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-n6pess5lwbghr/2M_ES.m3u8",
+      "web_url": "https://d2qh3gh0k5vp3v.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-n6pess5lwbghr/2M_ES.m3u8",
+      "category": "مغربية",
+      "is_snrt": false,
+      "is_active": true,
+      "order": 5
+    },
+    {
+      "id": "channel_006",
+      "name_ar": "الأمازيغية",
+      "name_fr": "Tamazight TV",
+      "logo": "tamazight",
+      "stream_url": "https://cdn.live.easybroadcast.io/abr_corp/73_tamazight_tccybxt/playlist_dvr.m3u8?token=j8OgObpEYCI5An_W3rimEexxE0g7V3yTQoMM8Pg9pw8&expires=1794521724&token_path=%2Fabr_corp%2F73_tamazight_tccybxt",
+      "web_url": "https://snrt.player.easybroadcast.io/events/73_tamazight_tccybxt",
+      "category": "مغربية",
+      "is_snrt": true,
+      "is_active": true,
+      "order": 6
+    },
+    {
+      "id": "channel_007",
+      "name_ar": "العيون",
+      "name_fr": "Laayoune TV",
+      "logo": "laayoune",
+      "stream_url": "https://cdn.live.easybroadcast.io/abr_corp/73_laayoune_pgagr52/playlist_dvr.m3u8?token=HDljXh14-y3UlSadLh0zn3cL8-bAfnOTCdOkAVmdXyg&expires=1794521782&token_path=%2Fabr_corp%2F73_laayoune_pgagr52",
+      "web_url": "https://snrt.player.easybroadcast.io/events/73_laayoune_pgagr52",
+      "category": "جهوية",
+      "is_snrt": true,
+      "is_active": true,
+      "order": 7
+    },
+    {
+      "id": "channel_008",
+      "name_ar": "أفلام",
+      "name_fr": "Aflam TV",
+      "logo": "aflam",
+      "stream_url": "https://snrtlive.ma/fr/aflam",
+      "web_url": "https://snrtlive.ma/fr/aflam",
+      "category": "ترفيه",
+      "is_snrt": true,
+      "is_active": true,
+      "order": 8
+    },
+    {
+      "id": "channel_009",
+      "name_ar": "Medi1TV",
+      "name_fr": "Médi 1 TV",
+      "logo": "Medi1",
+      "stream_url": "https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-afrique_tm7tu45/playlist_dvr.m3u8",
+      "web_url": "https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-afrique_tm7tu45/playlist_dvr.m3u8",
+      "category": "أخبار",
+      "is_snrt": false,
+      "is_active": true,
+      "order": 9
+    },
+    {
+      "id": "channel_010",
+      "name_ar": "M24",
+      "name_fr": "M24 TV",
+      "logo": "m24",
+      "stream_url": "https://stream-lb.livemediama.com/m24maroc/hls/stream_0/playlist.m3u8",
+      "web_url": "https://stream-lb.livemediama.com/m24maroc/hls/stream_0/playlist.m3u8",
+      "category": "أخبار",
+      "is_snrt": false,
+      "is_active": true,
+      "order": 10
+    },
+    {
+      "id": "channel_011",
+      "name_ar": "Tele Maroc",
+      "name_fr": "Télé Maroc",
+      "logo": "telemaroc",
+      "stream_url": "https://customer-gllhkkbamkskdl1p.cloudflarestream.com/eyJhbGciOiJSUzI1NiIsImtpZCI6ImI3YmIwODNmMDhkNmQ5NWExZjIzZWE3ZWRhOWY4NTZhIn0.eyJzdWIiOiI0MzUxZWZmODEwYjAzNjJmODhhZGE0NWE0ZmZlMzI5MSIsImtpZCI6ImI3YmIwODNmMDhkNmQ5NWExZjIzZWE3ZWRhOWY4NTZhIiwiZXhwIjoxNzk0NTYyMDY2LCJhY2Nlc3NSdWxlcyI6W3sidHlwZSI6ImlwLmdlb2lwLmNvdW50cnkiLCJhY3Rpb24iOiJibG9jayIsImNvdW50cnkiOlsiUlUiLCJCWSJdfV19.Ju4e84HGMpmX1E-nK19LSphP5fCPQy2NZ40IYouT_D3D3uXqKzJSOqxn1hrI7m7d_ex9PB-LSQDv4UOCWh8iecTYYDDJwnUwI41LBI1hS0ugDZUH9l_bsWtQFp3beRgDCWTop11kJlIOF5gIQSUTMnbwHvsjBc0RnQNc-W7DDG6GaY0jlYsMoxxz16Y-d9cywbURPudAswD-L_1hsi_VYphcPflz6yDobq8VU8OnxF1gN1HgNp2lERyxqWpxKQtolMAxh5ucQ8lN-EF6SycrQS0HY_mkbsVU8gFvr3cPp3HbHS9o0y9_Vv3hL4C0fPopGzSyadTScaBU5bnpShO3gQ/manifest/video.m3u8?CMCD=cid%3D%221794518866677%22%2Cmtp%3D500%2Cot%3Dm%2Csf%3Dh%2Csid%3D%22fdff3617-abcb-4d44-912a-c559d2cc3aa0%22%2Csu",
+      "web_url": "https://customer-gllhkkbamkskdl1p.cloudflarestream.com/eyJhbGciOiJSUzI1NiIsImtpZCI6ImI3YmIwODNmMDhkNmQ5NWExZjIzZWE3ZWRhOWY4NTZhIn0.eyJzdWIiOiI0MzUxZWZmODEwYjAzNjJmODhhZGE0NWE0ZmZlMzI5MSIsImtpZCI6ImI3YmIwODNmMDhkNmQ5NWExZjIzZWE3ZWRhOWY4NTZhIiwiZXhwIjoxNzk0NTYyMDY2LCJhY2Nlc3NSdWxlcyI6W3sidHlwZSI6ImlwLmdlb2lwLmNvdW50cnkiLCJhY3Rpb24iOiJibG9jayIsImNvdW50cnkiOlsiUlUiLCJCWSJdfV19.Ju4e84HGMpmX1E-nK19LSphP5fCPQy2NZ40IYouT_D3D3uXqKzJSOqxn1hrI7m7d_ex9PB-LSQDv4UOCWh8iecTYYDDJwnUwI41LBI1hS0ugDZUH9l_bsWtQFp3beRgDCWTop11kJlIOF5gIQSUTMnbwHvsjBc0RnQNc-W7DDG6GaY0jlYsMoxxz16Y-d9cywbURPudAswD-L_1hsi_VYphcPflz6yDobq8VU8OnxF1gN1HgNp2lERyxqWpxKQtolMAxh5ucQ8lN-EF6SycrQS0HY_mkbsVU8gFvr3cPp3HbHS9o0y9_Vv3hL4C0fPopGzSyadTScaBU5bnpShO3gQ/manifest/video.m3u8?CMCD=cid%3D%221794518866677%22%2Cmtp%3D500%2Cot%3Dm%2Csf%3Dh%2Csid%3D%22fdff3617-abcb-4d44-912a-c559d2cc3aa0%22%2Csu",
+      "category": "مغربية",
+      "is_snrt": false,
+      "is_active": true,
+      "order": 11
+    }
+  ]
 }
