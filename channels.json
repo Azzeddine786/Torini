@@ -29,7 +29,7 @@
 "app_open_excluded_activities": ["SplashActivity", "PlayerActivity"],
 
 "inter_enabled": true,
-"inter_every": 2,
+"inter_every": 1,
 "inter_skip_first": 0,
 "inter_max_per_session": 0,
 "inter_max_per_day": 0,
