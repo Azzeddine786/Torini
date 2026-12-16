@@ -1,6 +1,6 @@
 {
   "version": "2026.12.16",
-  "last_updated": "2026-12-03",
+  "last_updated": "2026-12-16",
   "update_message": "LevelPlay مزايدة (AdMob + Meta) + AdMob App Open ❤️ - نسخة محسّنة للربح",
   "total_channels": 11,
   "author": "Morocco TV App",
@@ -33,8 +33,8 @@
     "inter_enabled": true,
     "inter_every": 1,
     "inter_skip_first": 0,
-    "inter_max_per_session": 0,
-    "inter_max_per_day": 0,
+    "inter_max_per_session": 1,
+    "inter_max_per_day": 1,
     "inter_on_channel_open": true,
     "inter_on_epg_click": false,
     "fullscreen_gap_sec": 45,
@@ -43,8 +43,8 @@
     "native_enabled": true,
     "native_every": 6,
     "native_max_per_list": 2,
-    "native_home": false,
-    "native_home_every": 0,
+    "native_home": true,
+    "native_home_every": 2,
     "max_ad_content_rating": "T",
     "test_device_ids": [],
     "native_admob": "",
@@ -68,8 +68,7 @@
         "banner": "mhnxn9me3x0dcbj3",
         "interstitial": "gdwvtlvq333vyxdm",
         "native": "DefaultNative",
-        "rewarded": "DefaultRewarded",
-        
+        "rewarded": "DefaultRewarded"
       },
       "mediation": {
         "admob": {
@@ -88,66 +87,33 @@
       }
     },
     "ad_priority": {
-      "interstitial": [
-        "ironsource"
-      ],
-      "banner": [
-        "ironsource"
-      ],
-      "native": [
-        "ironsource"
-      ],
-      "rewarded": [
-        "ironsource"
-      ]
+      "interstitial": ["ironsource"],
+      "banner": ["ironsource"],
+      "native": ["ironsource"],
+      "rewarded": ["ironsource"]
     },
     "placements": {
-      "channels_native": {
-        "enabled": true,
-        "frequency": 6,
-        "max_ads": 1
-      },
-      "guide_banner": {
-        "enabled": true
-      },
-      "radio_native": {
-        "enabled": true,
-        "frequency": 8,
-        "max_ads": 2
-      },
-      "actus_native": {
-        "enabled": true,
-        "frequency": 5,
-        "max_ads": 2
-      },
-      "sport_native": {
-        "enabled": true,
-        "frequency": 6,
-        "max_ads": 1
-      },
-      "radio_banner": {
-        "enabled": false
-      },
-      "actus_banner": {
-        "enabled": false
-      },
-      "sport_banner": {
-        "enabled": true,
-        "position": "top"
-      },
+      "channels_native": { "enabled": true, "frequency": 6, "max_ads": 1 },
+      "home_native": { "enabled": true, "frequency": 2 },
+      "guide_banner": { "enabled": true },
+      "radio_native": { "enabled": true, "frequency": 8, "max_ads": 2 },
+      "actus_native": { "enabled": true, "frequency": 5, "max_ads": 2 },
+      "sport_native": { "enabled": true, "frequency": 6, "max_ads": 1 },
+      "radio_banner": { "enabled": true },
+      "actus_banner": { "enabled": true },
+      "sport_banner": { "enabled": true, "position": "top" },
       "navigation_interstitial": {
         "enabled": true,
-        "frequency": 1,
-        "min_interval_seconds": 45
+        "frequency": 4,
+        "min_interval_seconds": 45,
+        "pages": ["accueil", "guide", "radio", "actus", "sport"]
       },
       "player_interstitial": {
         "enabled": true,
         "frequency": 3,
         "min_interval_seconds": 45
       },
-      "app_open": {
-        "enabled": true
-      }
+      "app_open": { "enabled": true }
     },
     "appearance": {
       "dark": {
@@ -169,13 +135,7 @@
     "remote_config_enabled": true,
     "interstitial": {
       "enabled": true,
-      "enabled_pages": [
-        "Accueil",
-        "Guide",
-        "Radio",
-        "Actus",
-        "Sport"
-      ],
+      "enabled_pages": ["Accueil", "Guide", "Radio", "Actus", "Sport"],
       "show_after_navigation_count": 4,
       "min_interval_seconds": 45,
       "max_per_session": 3,
@@ -185,43 +145,17 @@
     },
     "native": {
       "enabled": true,
-      "accueil": {
-        "enabled": true,
-        "after_items": 6,
-        "max_ads": 1
-      },
-      "actus": {
-        "enabled": true,
-        "after_items": 5,
-        "max_ads": 2
-      },
-      "radio": {
-        "enabled": true,
-        "after_items": 8,
-        "max_ads": 2
-      },
-      "sport": {
-        "enabled": true,
-        "after_items": 6,
-        "max_ads": 1
-      }
+      "accueil": { "enabled": true, "after_items": 6, "max_ads": 1 },
+      "actus": { "enabled": true, "after_items": 5, "max_ads": 2 },
+      "radio": { "enabled": true, "after_items": 8, "max_ads": 2 },
+      "sport": { "enabled": true, "after_items": 6, "max_ads": 1 }
     },
     "banner": {
       "enabled": true,
-      "guide": {
-        "enabled": true,
-        "position": "bottom"
-      },
-      "sport": {
-        "enabled": true,
-        "position": "top"
-      },
-      "radio": {
-        "enabled": false
-      },
-      "actus": {
-        "enabled": false
-      }
+      "guide": { "enabled": true, "position": "top" },
+      "sport": { "enabled": true, "position": "top" },
+      "radio": { "enabled": true },
+      "actus": { "enabled": true }
     },
     "appearance": {
       "dark": {
