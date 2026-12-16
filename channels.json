@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.3",
+  "version": "2026.12.16",
   "last_updated": "2026-12-03",
   "update_message": "LevelPlay مزايدة (AdMob + Meta) + AdMob App Open ❤️ - نسخة محسّنة للربح",
   "total_channels": 11,
@@ -137,13 +137,13 @@
       },
       "navigation_interstitial": {
         "enabled": true,
-        "frequency": 4,
-        "min_interval_seconds": 180
+        "frequency": 1,
+        "min_interval_seconds": 45
       },
       "player_interstitial": {
         "enabled": true,
         "frequency": 3,
-        "min_interval_seconds": 180
+        "min_interval_seconds": 45
       },
       "app_open": {
         "enabled": true
@@ -177,7 +177,7 @@
         "Sport"
       ],
       "show_after_navigation_count": 4,
-      "min_interval_seconds": 180,
+      "min_interval_seconds": 45,
       "max_per_session": 3,
       "max_per_day": 5,
       "show_on_first_launch": false,
