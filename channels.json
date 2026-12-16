@@ -104,6 +104,42 @@
 }
 },
 
+"ads_config": {
+"enabled": true,
+"remote_config_enabled": true,
+
+"interstitial": {
+"enabled": true,
+"enabled_pages": ["Accueil", "Guide", "Radio", "Actus", "Sport"],
+"show_after_navigation_count": 3,
+"min_interval_seconds": 90,
+"max_per_session": 3,
+"max_per_day": 8,
+"show_on_first_launch": false,
+"show_only_when_loaded": true
+},
+
+"native": {
+"enabled": true,
+"accueil": { "enabled": true, "after_items": 5, "max_ads": 3 },
+"actus": { "enabled": true, "after_items": 4, "max_ads": 3 },
+"radio": { "enabled": true, "after_items": 5, "max_ads": 3 }
+},
+
+"banner": {
+"enabled": true,
+"guide": { "enabled": true, "position": "bottom" },
+"sport": { "enabled": true, "position": "bottom" }
+},
+
+"appearance": {
+"dark": { "native_background": "#202F49", "native_border": "#46618A", "native_text": "#F4F7FF" },
+"light": { "native_background": "#F0F5FF", "native_border": "#CBD9EE", "native_text": "#17243A" }
+},
+
+"refresh_interval_hours": 6
+},
+
 "channels": [
 {
 "id": "channel_005",
