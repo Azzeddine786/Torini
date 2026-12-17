@@ -104,13 +104,13 @@
       "sport_banner": { "enabled": true, "position": "top" },
       "navigation_interstitial": {
         "enabled": true,
-        "frequency": 4,
+        "frequency": 1,
         "min_interval_seconds": 45,
         "pages": ["accueil", "guide", "radio", "actus", "sport"]
       },
       "player_interstitial": {
         "enabled": true,
-        "frequency": 3,
+        "frequency": 1,
         "min_interval_seconds": 45
       },
       "app_open": { "enabled": true }
