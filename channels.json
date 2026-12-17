@@ -36,7 +36,7 @@
     "inter_max_per_session": 100,
 "inter_max_per_day": 100,
     "inter_on_channel_open": true,
-    "inter_on_epg_click": false,
+    "inter_on_epg_click": true,
     "fullscreen_gap_sec": 45,
     "banner_enabled": true,
     "banner_reload_every_sec": 60,
