@@ -67,9 +67,7 @@
       "ad_units": {
         "banner": "mhnxn9me3x0dcbj3",
         "interstitial": "gdwvtlvq333vyxdm",
-        "banner_instance_name": "DefaultBanner",
-"interstitial_instance_name": "DefaultInterstitial",
-        "native": "DefaultNative",
+    "native": "DefaultNative",
         "rewarded": "DefaultRewarded"
       },
       "mediation": {
