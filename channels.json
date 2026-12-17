@@ -99,8 +99,8 @@
       "radio_native": { "enabled": true, "frequency": 8, "max_ads": 2 },
       "actus_native": { "enabled": true, "frequency": 5, "max_ads": 2 },
       "sport_native": { "enabled": true, "frequency": 6, "max_ads": 1 },
-      "radio_banner": { "enabled": true },
-      "actus_banner": { "enabled": true },
+      "radio_banner": { "enabled": false },
+      "actus_banner": { "enabled": false },
       "sport_banner": { "enabled": true, "position": "top" },
       "navigation_interstitial": {
         "enabled": true,
