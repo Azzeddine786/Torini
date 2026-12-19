@@ -19,8 +19,8 @@
     "app_open_on_foreground": true,
     "app_open_every": 1,
     "app_open_min_launches": 1,
-    "app_open_min_background_sec": 120,
-    "app_open_min_background_seconds": 120,
+    "app_open_min_background_sec": 100,
+    "app_open_min_background_seconds": 100,
     "app_open_cooldown_sec": 120,
     "app_open_max_per_session": 0,
     "app_open_max_per_day": 0,
@@ -107,13 +107,11 @@
       "navigation_interstitial": {
         "enabled": true,
         "frequency": 1,
-        "min_interval_seconds": 45,
         "pages": ["accueil", "guide", "radio", "actus", "sport"]
       },
       "player_interstitial": {
         "enabled": true,
-        "frequency": 1,
-        "min_interval_seconds": 45
+        "frequency": 1
       },
       "app_open": { "enabled": true }
     },
@@ -139,7 +137,6 @@
       "enabled": true,
       "enabled_pages": ["Accueil", "Guide", "Radio", "Actus", "Sport"],
       "show_after_navigation_count": 4,
-      "min_interval_seconds": 45,
       "max_per_session": 3,
       "max_per_day": 5,
       "show_on_first_launch": false,
