@@ -2,7 +2,7 @@
   "version": "2026.12.16",
   "last_updated": "2026-12-16",
   "update_message": "LevelPlay مزايدة (AdMob + Meta) + AdMob App Open ❤️ - نسخة محسّنة للربح",
-  "total_channels": 11,
+  "total_channels": 12,
   "author": "Morocco TV App",
   "website": "https://moroccotv.app",
   "ads": {
@@ -19,11 +19,11 @@
     "app_open_on_foreground": true,
     "app_open_every": 1,
     "app_open_min_launches": 1,
-"app_open_min_background_sec": 120,
-"app_open_min_background_seconds": 120,
-"app_open_cooldown_sec": 120,
-"app_open_max_per_session": 0,
-"app_open_max_per_day": 0,
+    "app_open_min_background_sec": 120,
+    "app_open_min_background_seconds": 120,
+    "app_open_cooldown_sec": 120,
+    "app_open_max_per_session": 0,
+    "app_open_max_per_day": 0,
     "app_open_expiry_hours": 4,
     "app_open_cold_start_wait_ms": 2000,
     "app_open_excluded_activities": [
@@ -34,7 +34,7 @@
     "inter_every": 1,
     "inter_skip_first": 0,
     "inter_max_per_session": 100,
-"inter_max_per_day": 100,
+    "inter_max_per_day": 100,
     "inter_on_channel_open": true,
     "inter_on_epg_click": true,
     "fullscreen_gap_sec": 45,
@@ -68,8 +68,8 @@
         "banner": "mhnxn9me3x0dcbj3",
         "interstitial": "gdwvtlvq333vyxdm",
         "banner_instance_name": "DefaultBanner",
-"interstitial_instance_name": "DefaultInterstitial",
-    "native": "DefaultNative",
+        "interstitial_instance_name": "DefaultInterstitial",
+        "native": "DefaultNative",
         "rewarded": "DefaultRewarded"
       },
       "mediation": {
@@ -102,7 +102,7 @@
       "actus_native": { "enabled": true, "frequency": 5, "max_ads": 2 },
       "sport_native": { "enabled": true, "frequency": 6, "max_ads": 1 },
       "radio_banner": { "enabled": false },
-       "actus_banner": { "enabled": true},
+      "actus_banner": { "enabled": true },
       "sport_banner": { "enabled": true, "position": "top" },
       "navigation_interstitial": {
         "enabled": true,
@@ -261,7 +261,7 @@
       "order": 7
     },
     {
-      "id": "channel_008",
+      "id": "channel_012",
       "name_ar": "أفلام",
       "name_fr": "Aflam TV",
       "logo": "aflam",
@@ -307,6 +307,18 @@
       "is_snrt": false,
       "is_active": true,
       "order": 11
+    },
+    {
+      "id": "channel_008",
+      "name_ar": "الثقافية",
+      "name_fr": "Athaqafia",
+      "logo": "bl_tv_attakafiya",
+      "stream_url": "https://aloula-proxy.rjeghal.workers.dev/proxy/ts_corp/73_arrabia_hthcj4p/playlist_dvr.m3u8",
+      "web_url": "https://cdn-globecast.akamaized.net/live/eds/arrabiaa/hls_snrt/index.m3u8",
+      "category": "ثقافية",
+      "is_snrt": true,
+      "is_active": true,
+      "order": 12
     }
   ]
 }
