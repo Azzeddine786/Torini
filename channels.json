@@ -99,7 +99,7 @@
       "home_native": { "enabled": true, "frequency": 2 },
       "guide_banner": { "enabled": true },
       "radio_native": { "enabled": true, "frequency": 8, "max_ads": 2 },
-      "actus_native": { "enabled": true, "frequency": 5, "max_ads": 2 },
+      "actus_native": { "enabled": true, "frequency": 6, "max_ads": 3 },
       "sport_native": { "enabled": true, "frequency": 6, "max_ads": 1 },
       "radio_banner": { "enabled": false },
       "actus_banner": { "enabled": true },
