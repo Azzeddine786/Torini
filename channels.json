@@ -144,7 +144,7 @@
     },
     "native": {
       "enabled": true,
-      "accueil": { "enabled": true, "after_items": 6, "max_ads": 1 },
+      "accueil": { "enabled": true, "after_items": 5, "max_ads": 2 },
       "actus": { "enabled": true, "after_items": 5, "max_ads": 2 },
       "radio": { "enabled": true, "after_items": 8, "max_ads": 2 },
       "sport": { "enabled": true, "after_items": 6, "max_ads": 1 }
