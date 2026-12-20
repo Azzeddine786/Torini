@@ -41,7 +41,7 @@
     "banner_enabled": true,
     "banner_reload_every_sec": 60,
     "native_enabled": true,
-    "native_every": 6,
+    "native_every": 5,
     "native_max_per_list": 2,
     "native_home": true,
     "native_home_every": 2,
