@@ -136,10 +136,10 @@
     "interstitial": {
       "enabled": true,
       "enabled_pages": ["Accueil", "Guide", "Radio", "Actus", "Sport"],
-      "show_after_navigation_count": 4,
+      "show_after_navigation_count": 1,
       "max_per_session": 3,
       "max_per_day": 5,
-      "show_on_first_launch": false,
+      "show_on_first_launch": true,
       "show_only_when_loaded": true
     },
     "native": {
