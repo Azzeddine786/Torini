@@ -374,8 +374,8 @@
       "player2": {
         "enabled": true,
         "mode": "stream",
-        "stream_url": "",
-        "web_url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/2m_monde/live.livx/playlist.m3u8",
+        "stream_url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/2m_monde/live.livx/playlist.m3u8",
+        "web_url": "",
         "fallback_enabled": true 
       }
     },
