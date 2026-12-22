@@ -89,31 +89,75 @@
       }
     },
     "ad_priority": {
-      "interstitial": ["ironsource"],
-      "banner": ["ironsource"],
-      "native": ["ironsource"],
-      "rewarded": ["ironsource"]
+      "interstitial": [
+        "ironsource"
+      ],
+      "banner": [
+        "ironsource"
+      ],
+      "native": [
+        "ironsource"
+      ],
+      "rewarded": [
+        "ironsource"
+      ]
     },
     "placements": {
-      "channels_native": { "enabled": true, "frequency": 6, "max_ads": 1 },
-      "home_native": { "enabled": true, "frequency": 2 },
-      "guide_banner": { "enabled": true },
-      "radio_native": { "enabled": true, "frequency": 8, "max_ads": 2 },
-      "actus_native": { "enabled": true, "frequency": 6, "max_ads": 3 },
-      "sport_native": { "enabled": true, "frequency": 6, "max_ads": 1 },
-      "radio_banner": { "enabled": false },
-      "actus_banner": { "enabled": true },
-      "sport_banner": { "enabled": true, "position": "top" },
+      "channels_native": {
+        "enabled": true,
+        "frequency": 6,
+        "max_ads": 1
+      },
+      "home_native": {
+        "enabled": true,
+        "frequency": 2
+      },
+      "guide_banner": {
+        "enabled": true
+      },
+      "radio_native": {
+        "enabled": true,
+        "frequency": 8,
+        "max_ads": 2
+      },
+      "actus_native": {
+        "enabled": true,
+        "frequency": 6,
+        "max_ads": 3
+      },
+      "sport_native": {
+        "enabled": true,
+        "frequency": 6,
+        "max_ads": 1
+      },
+      "radio_banner": {
+        "enabled": false
+      },
+      "actus_banner": {
+        "enabled": true
+      },
+      "sport_banner": {
+        "enabled": true,
+        "position": "top"
+      },
       "navigation_interstitial": {
         "enabled": true,
         "frequency": 1,
-        "pages": ["accueil", "guide", "radio", "actus", "sport"]
+        "pages": [
+          "accueil",
+          "guide",
+          "radio",
+          "actus",
+          "sport"
+        ]
       },
       "player_interstitial": {
         "enabled": true,
         "frequency": 1
       },
-      "app_open": { "enabled": true }
+      "app_open": {
+        "enabled": true
+      }
     },
     "appearance": {
       "dark": {
@@ -135,7 +179,13 @@
     "remote_config_enabled": true,
     "interstitial": {
       "enabled": true,
-      "enabled_pages": ["Accueil", "Guide", "Radio", "Actus", "Sport"],
+      "enabled_pages": [
+        "Accueil",
+        "Guide",
+        "Radio",
+        "Actus",
+        "Sport"
+      ],
       "show_after_navigation_count": 1,
       "max_per_session": 3,
       "max_per_day": 5,
@@ -144,17 +194,43 @@
     },
     "native": {
       "enabled": true,
-      "accueil": { "enabled": true, "after_items": 5, "max_ads": 2 },
-      "actus": { "enabled": true, "after_items": 5, "max_ads": 2 },
-      "radio": { "enabled": true, "after_items": 8, "max_ads": 2 },
-      "sport": { "enabled": true, "after_items": 6, "max_ads": 1 }
+      "accueil": {
+        "enabled": true,
+        "after_items": 5,
+        "max_ads": 2
+      },
+      "actus": {
+        "enabled": true,
+        "after_items": 5,
+        "max_ads": 2
+      },
+      "radio": {
+        "enabled": true,
+        "after_items": 8,
+        "max_ads": 2
+      },
+      "sport": {
+        "enabled": true,
+        "after_items": 6,
+        "max_ads": 1
+      }
     },
     "banner": {
       "enabled": true,
-      "guide": { "enabled": true, "position": "top" },
-      "sport": { "enabled": true, "position": "top" },
-      "radio": { "enabled": true },
-      "actus": { "enabled": true }
+      "guide": {
+        "enabled": true,
+        "position": "top"
+      },
+      "sport": {
+        "enabled": true,
+        "position": "top"
+      },
+      "radio": {
+        "enabled": true
+      },
+      "actus": {
+        "enabled": true
+      }
     },
     "appearance": {
       "dark": {
@@ -183,7 +259,21 @@
       "category": "مغربية",
       "is_snrt": true,
       "is_active": true,
-      "order": 1
+      "order": 1,
+      "player1": {
+        "enabled": true,
+        "mode": "auto",
+        "stream_url": "https://archive.org/serve/player2_announcement-1_202611/player2_announcement-1.mp4",
+        "web_url": "https://snrt.player.easybroadcast.io/events/73_assadissa_7b7u5n1",
+        "fallback_enabled": true
+      },
+      "player2": {
+        "enabled": true,
+        "mode": "web",
+        "stream_url": "https://archive.org/serve/player2_announcement-1_202611/player2_announcement-1.mp4",
+        "web_url": "https://snrt.player.easybroadcast.io/events/73_assadissa_7b7u5n1",
+        "fallback_enabled": true
+      }
     },
     {
       "id": "channel_002",
@@ -195,7 +285,21 @@
       "category": "مغربية",
       "is_snrt": true,
       "is_active": true,
-      "order": 2
+      "order": 2,
+      "player1": {
+        "enabled": true,
+        "mode": "auto",
+        "stream_url": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=aloula1",
+        "web_url": "https://snrt.player.easybroadcast.io/events/73_aloula_w1dqfwm",
+        "fallback_enabled": true
+      },
+      "player2": {
+        "enabled": true,
+        "mode": "web",
+        "stream_url": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=aloula1",
+        "web_url": "https://snrt.player.easybroadcast.io/events/73_aloula_w1dqfwm",
+        "fallback_enabled": true
+      }
     },
     {
       "id": "channel_003",
@@ -207,7 +311,21 @@
       "category": "رياضية",
       "is_snrt": true,
       "is_active": true,
-      "order": 3
+      "order": 3,
+      "player1": {
+        "enabled": true,
+        "mode": "auto",
+        "stream_url": "https://cdn.live.easybroadcast.io/abr_corp/73_arryadia_k2tgcj0/playlist_dvr.m3u8?token=dvX2egpyf6ww21fD9a_A2SWaIxEA4Z-OX1tCUUzGCDM&expires=1794521577&token_path=%2Fabr_corp%2F73_arryadia_k2tgcj0",
+        "web_url": "https://snrt.player.easybroadcast.io/events/73_arryadia_k2tgcj0",
+        "fallback_enabled": true
+      },
+      "player2": {
+        "enabled": true,
+        "mode": "web",
+        "stream_url": "https://cdn.live.easybroadcast.io/abr_corp/73_arryadia_k2tgcj0/playlist_dvr.m3u8?token=dvX2egpyf6ww21fD9a_A2SWaIxEA4Z-OX1tCUUzGCDM&expires=1794521577&token_path=%2Fabr_corp%2F73_arryadia_k2tgcj0",
+        "web_url": "https://snrt.player.easybroadcast.io/events/73_arryadia_k2tgcj0",
+        "fallback_enabled": true
+      }
     },
     {
       "id": "channel_001",
@@ -219,7 +337,21 @@
       "category": "مغربية",
       "is_snrt": true,
       "is_active": true,
-      "order": 4
+      "order": 4,
+      "player1": {
+        "enabled": true,
+        "mode": "auto",
+        "stream_url": "https://cdn.live.easybroadcast.io/abr_corp/73_almaghribia_83tz85q/playlist_dvr.m3u8?token=vgy_42PiYxLwgRqMEb_YxVW0euV1rCYe0_WbXeHMJrg&expires=1794521628&token_path=%2Fabr_corp%2F73_almaghribia_83tz85q",
+        "web_url": "https://snrt.player.easybroadcast.io/events/73_almaghribia_83tz85q",
+        "fallback_enabled": true
+      },
+      "player2": {
+        "enabled": true,
+        "mode": "web",
+        "stream_url": "https://cdn.live.easybroadcast.io/abr_corp/73_almaghribia_83tz85q/playlist_dvr.m3u8?token=vgy_42PiYxLwgRqMEb_YxVW0euV1rCYe0_WbXeHMJrg&expires=1794521628&token_path=%2Fabr_corp%2F73_almaghribia_83tz85q",
+        "web_url": "https://snrt.player.easybroadcast.io/events/73_almaghribia_83tz85q",
+        "fallback_enabled": true
+      }
     },
     {
       "id": "channel_004",
@@ -231,7 +363,21 @@
       "category": "مغربية",
       "is_snrt": true,
       "is_active": true,
-      "order": 5
+      "order": 5,
+      "player1": {
+        "enabled": true,
+        "mode": "auto",
+        "stream_url": "https://d2qh3gh0k5vp3v.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-n6pess5lwbghr/2M_ES.m3u8",
+        "web_url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/2m_monde/live.livx/playlist.m3u8",
+        "fallback_enabled": true
+      },
+      "player2": {
+        "enabled": true,
+        "mode": "web",
+        "stream_url": "https://d2qh3gh0k5vp3v.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-n6pess5lwbghr/2M_ES.m3u8",
+        "web_url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/2m_monde/live.livx/playlist.m3u8",
+        "fallback_enabled": true
+      }
     },
     {
       "id": "channel_006",
@@ -243,7 +389,21 @@
       "category": "مغربية",
       "is_snrt": true,
       "is_active": true,
-      "order": 6
+      "order": 6,
+      "player1": {
+        "enabled": true,
+        "mode": "auto",
+        "stream_url": "https://cdn.live.easybroadcast.io/abr_corp/73_tamazight_tccybxt/playlist_dvr.m3u8?token=j8OgObpEYCI5An_W3rimEexxE0g7V3yTQoMM8Pg9pw8&expires=1794521724&token_path=%2Fabr_corp%2F73_tamazight_tccybxt",
+        "web_url": "https://snrt.player.easybroadcast.io/events/73_tamazight_tccybxt",
+        "fallback_enabled": true
+      },
+      "player2": {
+        "enabled": true,
+        "mode": "web",
+        "stream_url": "https://cdn.live.easybroadcast.io/abr_corp/73_tamazight_tccybxt/playlist_dvr.m3u8?token=j8OgObpEYCI5An_W3rimEexxE0g7V3yTQoMM8Pg9pw8&expires=1794521724&token_path=%2Fabr_corp%2F73_tamazight_tccybxt",
+        "web_url": "https://snrt.player.easybroadcast.io/events/73_tamazight_tccybxt",
+        "fallback_enabled": true
+      }
     },
     {
       "id": "channel_007",
@@ -255,7 +415,21 @@
       "category": "جهوية",
       "is_snrt": true,
       "is_active": true,
-      "order": 7
+      "order": 7,
+      "player1": {
+        "enabled": true,
+        "mode": "auto",
+        "stream_url": "https://cdn.live.easybroadcast.io/abr_corp/73_laayoune_pgagr52/playlist_dvr.m3u8?token=HDljXh14-y3UlSadLh0zn3cL8-bAfnOTCdOkAVmdXyg&expires=1794521782&token_path=%2Fabr_corp%2F73_laayoune_pgagr52",
+        "web_url": "https://snrt.player.easybroadcast.io/events/73_laayoune_pgagr52",
+        "fallback_enabled": true
+      },
+      "player2": {
+        "enabled": true,
+        "mode": "web",
+        "stream_url": "https://cdn.live.easybroadcast.io/abr_corp/73_laayoune_pgagr52/playlist_dvr.m3u8?token=HDljXh14-y3UlSadLh0zn3cL8-bAfnOTCdOkAVmdXyg&expires=1794521782&token_path=%2Fabr_corp%2F73_laayoune_pgagr52",
+        "web_url": "https://snrt.player.easybroadcast.io/events/73_laayoune_pgagr52",
+        "fallback_enabled": true
+      }
     },
     {
       "id": "channel_012",
@@ -267,7 +441,21 @@
       "category": "ترفيه",
       "is_snrt": true,
       "is_active": true,
-      "order": 8
+      "order": 8,
+      "player1": {
+        "enabled": true,
+        "mode": "auto",
+        "stream_url": "https://snrtlive.ma/fr/aflam",
+        "web_url": "https://snrtlive.ma/fr/aflam",
+        "fallback_enabled": true
+      },
+      "player2": {
+        "enabled": true,
+        "mode": "web",
+        "stream_url": "https://snrtlive.ma/fr/aflam",
+        "web_url": "https://snrtlive.ma/fr/aflam",
+        "fallback_enabled": true
+      }
     },
     {
       "id": "channel_009",
@@ -279,7 +467,21 @@
       "category": "أخبار",
       "is_snrt": false,
       "is_active": true,
-      "order": 9
+      "order": 9,
+      "player1": {
+        "enabled": true,
+        "mode": "auto",
+        "stream_url": "https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-afrique_tm7tu45/playlist_dvr.m3u8",
+        "web_url": "https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-arabic_g90v4ec/playlist_dvr.m3u8",
+        "fallback_enabled": true
+      },
+      "player2": {
+        "enabled": true,
+        "mode": "web",
+        "stream_url": "https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-afrique_tm7tu45/playlist_dvr.m3u8",
+        "web_url": "https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-arabic_g90v4ec/playlist_dvr.m3u8",
+        "fallback_enabled": true
+      }
     },
     {
       "id": "channel_010",
@@ -291,7 +493,21 @@
       "category": "أخبار",
       "is_snrt": false,
       "is_active": true,
-      "order": 10
+      "order": 10,
+      "player1": {
+        "enabled": true,
+        "mode": "auto",
+        "stream_url": "https://stream-lb.livemediama.com/m24maroc/hls/stream_0/playlist.m3u8",
+        "web_url": "https://stream-lb.livemediama.com/m24maroc/hls/stream_0/playlist.m3u8",
+        "fallback_enabled": true
+      },
+      "player2": {
+        "enabled": true,
+        "mode": "auto",
+        "stream_url": "https://stream-lb.livemediama.com/m24maroc/hls/stream_0/playlist.m3u8",
+        "web_url": "https://stream-lb.livemediama.com/m24maroc/hls/stream_0/playlist.m3u8",
+        "fallback_enabled": true
+      }
     },
     {
       "id": "channel_011",
@@ -303,7 +519,21 @@
       "category": "مغربية",
       "is_snrt": false,
       "is_active": true,
-      "order": 11
+      "order": 11,
+      "player1": {
+        "enabled": true,
+        "mode": "auto",
+        "stream_url": "https://customer-gllhkkbamkskdl1p.cloudflarestream.com/eyJhbGciOiJSUzI1NiIsImtpZCI6ImI3YmIwODNmMDhkNmQ5NWExZjIzZWE3ZWRhOWY4NTZhIn0.eyJzdWIiOiI0MzUxZWZmODEwYjAzNjJmODhhZGE0NWE0ZmZlMzI5MSIsImtpZCI6ImI3YmIwODNmMDhkNmQ5NWExZjIzZWE3ZWRhOWY4NTZhIiwiZXhwIjoxNzk0NTYyMDY2LCJhY2Nlc3NSdWxlcyI6W3sidHlwZSI6ImlwLmdlb2lwLmNvdW50cnkiLCJhY3Rpb24iOiJibG9jayIsImNvdW50cnkiOlsiUlUiLCJCWSJdfV19.Ju4e84HGMpmX1E-nK19LSphP5fCPQy2NZ40IYouT_D3D3uXqKzJSOqxn1hrI7m7d_ex9PB-LSQDv4UOCWh8iecTYYDDJwnUwI41LBI1hS0ugDZUH9l_bsWtQFp3beRgDCWTop11kJlIOF5gIQSUTMnbwHvsjBc0RnQNc-W7DDG6GaY0jlYsMoxxz16Y-d9cywbURPudAswD-L_1hsi_VYphcPflz6yDobq8VU8OnxF1gN1HgNp2lERyxqWpxKQtolMAxh5ucQ8lN-EF6SycrQS0HY_mkbsVU8gFvr3cPp3HbHS9o0y9_Vv3hL4C0fPopGzSyadTScaBU5bnpShO3gQ/manifest/video.m3u8?CMCD=cid%3D%221794518866677%22%2Cmtp%3D500%2Cot%3Dm%2Csf%3Dh%2Csid%3D%22fdff3617-abcb-4d44-912a-c559d2cc3aa0%22%2Csu",
+        "web_url": "https://customer-gllhkkbamkskdl1p.cloudflarestream.com/eyJhbGciOiJSUzI1NiIsImtpZCI6ImI3YmIwODNmMDhkNmQ5NWExZjIzZWE3ZWRhOWY4NTZhIn0.eyJzdWIiOiI0MzUxZWZmODEwYjAzNjJmODhhZGE0NWE0ZmZlMzI5MSIsImtpZCI6ImI3YmIwODNmMDhkNmQ5NWExZjIzZWE3ZWRhOWY4NTZhIiwiZXhwIjoxNzk0NTYyMDY2LCJhY2Nlc3NSdWxlcyI6W3sidHlwZSI6ImlwLmdlb2lwLmNvdW50cnkiLCJhY3Rpb24iOiJibG9jayIsImNvdW50cnkiOlsiUlUiLCJCWSJdfV19.Ju4e84HGMpmX1E-nK19LSphP5fCPQy2NZ40IYouT_D3D3uXqKzJSOqxn1hrI7m7d_ex9PB-LSQDv4UOCWh8iecTYYDDJwnUwI41LBI1hS0ugDZUH9l_bsWtQFp3beRgDCWTop11kJlIOF5gIQSUTMnbwHvsjBc0RnQNc-W7DDG6GaY0jlYsMoxxz16Y-d9cywbURPudAswD-L_1hsi_VYphcPflz6yDobq8VU8OnxF1gN1HgNp2lERyxqWpxKQtolMAxh5ucQ8lN-EF6SycrQS0HY_mkbsVU8gFvr3cPp3HbHS9o0y9_Vv3hL4C0fPopGzSyadTScaBU5bnpShO3gQ/manifest/video.m3u8?CMCD=cid%3D%221794518866677%22%2Cmtp%3D500%2Cot%3Dm%2Csf%3Dh%2Csid%3D%22fdff3617-abcb-4d44-912a-c559d2cc3aa0%22%2Csu",
+        "fallback_enabled": true
+      },
+      "player2": {
+        "enabled": true,
+        "mode": "web",
+        "stream_url": "https://customer-gllhkkbamkskdl1p.cloudflarestream.com/eyJhbGciOiJSUzI1NiIsImtpZCI6ImI3YmIwODNmMDhkNmQ5NWExZjIzZWE3ZWRhOWY4NTZhIn0.eyJzdWIiOiI0MzUxZWZmODEwYjAzNjJmODhhZGE0NWE0ZmZlMzI5MSIsImtpZCI6ImI3YmIwODNmMDhkNmQ5NWExZjIzZWE3ZWRhOWY4NTZhIiwiZXhwIjoxNzk0NTYyMDY2LCJhY2Nlc3NSdWxlcyI6W3sidHlwZSI6ImlwLmdlb2lwLmNvdW50cnkiLCJhY3Rpb24iOiJibG9jayIsImNvdW50cnkiOlsiUlUiLCJCWSJdfV19.Ju4e84HGMpmX1E-nK19LSphP5fCPQy2NZ40IYouT_D3D3uXqKzJSOqxn1hrI7m7d_ex9PB-LSQDv4UOCWh8iecTYYDDJwnUwI41LBI1hS0ugDZUH9l_bsWtQFp3beRgDCWTop11kJlIOF5gIQSUTMnbwHvsjBc0RnQNc-W7DDG6GaY0jlYsMoxxz16Y-d9cywbURPudAswD-L_1hsi_VYphcPflz6yDobq8VU8OnxF1gN1HgNp2lERyxqWpxKQtolMAxh5ucQ8lN-EF6SycrQS0HY_mkbsVU8gFvr3cPp3HbHS9o0y9_Vv3hL4C0fPopGzSyadTScaBU5bnpShO3gQ/manifest/video.m3u8?CMCD=cid%3D%221794518866677%22%2Cmtp%3D500%2Cot%3Dm%2Csf%3Dh%2Csid%3D%22fdff3617-abcb-4d44-912a-c559d2cc3aa0%22%2Csu",
+        "web_url": "https://customer-gllhkkbamkskdl1p.cloudflarestream.com/eyJhbGciOiJSUzI1NiIsImtpZCI6ImI3YmIwODNmMDhkNmQ5NWExZjIzZWE3ZWRhOWY4NTZhIn0.eyJzdWIiOiI0MzUxZWZmODEwYjAzNjJmODhhZGE0NWE0ZmZlMzI5MSIsImtpZCI6ImI3YmIwODNmMDhkNmQ5NWExZjIzZWE3ZWRhOWY4NTZhIiwiZXhwIjoxNzk0NTYyMDY2LCJhY2Nlc3NSdWxlcyI6W3sidHlwZSI6ImlwLmdlb2lwLmNvdW50cnkiLCJhY3Rpb24iOiJibG9jayIsImNvdW50cnkiOlsiUlUiLCJCWSJdfV19.Ju4e84HGMpmX1E-nK19LSphP5fCPQy2NZ40IYouT_D3D3uXqKzJSOqxn1hrI7m7d_ex9PB-LSQDv4UOCWh8iecTYYDDJwnUwI41LBI1hS0ugDZUH9l_bsWtQFp3beRgDCWTop11kJlIOF5gIQSUTMnbwHvsjBc0RnQNc-W7DDG6GaY0jlYsMoxxz16Y-d9cywbURPudAswD-L_1hsi_VYphcPflz6yDobq8VU8OnxF1gN1HgNp2lERyxqWpxKQtolMAxh5ucQ8lN-EF6SycrQS0HY_mkbsVU8gFvr3cPp3HbHS9o0y9_Vv3hL4C0fPopGzSyadTScaBU5bnpShO3gQ/manifest/video.m3u8?CMCD=cid%3D%221794518866677%22%2Cmtp%3D500%2Cot%3Dm%2Csf%3Dh%2Csid%3D%22fdff3617-abcb-4d44-912a-c559d2cc3aa0%22%2Csu",
+        "fallback_enabled": true
+      }
     },
     {
       "id": "channel_008",
@@ -315,7 +545,21 @@
       "category": "ثقافية",
       "is_snrt": true,
       "is_active": true,
-      "order": 12
+      "order": 12,
+      "player1": {
+        "enabled": true,
+        "mode": "auto",
+        "stream_url": "https://aloula-proxy.rjeghal.workers.dev/proxy/ts_corp/73_arrabia_hthcj4p/playlist_dvr.m3u8",
+        "web_url": "https://snrt.player.easybroadcast.io/events/73_arrabia_hthcj4p",
+        "fallback_enabled": true
+      },
+      "player2": {
+        "enabled": true,
+        "mode": "web",
+        "stream_url": "https://aloula-proxy.rjeghal.workers.dev/proxy/ts_corp/73_arrabia_hthcj4p/playlist_dvr.m3u8",
+        "web_url": "https://snrt.player.easybroadcast.io/events/73_arrabia_hthcj4p",
+        "fallback_enabled": true
+      }
     }
   ]
 }
