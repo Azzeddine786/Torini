@@ -419,14 +419,14 @@
       "player1": {
         "enabled": true,
         "mode": "auto",
-        "stream_url": "https://cdn.live.easybroadcast.io/abr_corp/73_laayoune_pgagr52/playlist_dvr.m3u8?token=HDljXh14-y3UlSadLh0zn3cL8-bAfnOTCdOkAVmdXyg&expires=1794521782&token_path=%2Fabr_corp%2F73_laayoune_pgagr52",
-        "web_url": "https://snrt.player.easybroadcast.io/events/73_laayoune_pgagr52",
+        "stream_url": "",
+        "web_url": "http://edge02.cdn.omxx.net/live/ar/ma/xx/laayoune/index.m3u8",
         "fallback_enabled": true
       },
       "player2": {
         "enabled": true,
         "mode": "web",
-        "stream_url": "https://cdn.live.easybroadcast.io/abr_corp/73_laayoune_pgagr52/playlist_dvr.m3u8?token=HDljXh14-y3UlSadLh0zn3cL8-bAfnOTCdOkAVmdXyg&expires=1794521782&token_path=%2Fabr_corp%2F73_laayoune_pgagr52",
+        "stream_url": "",
         "web_url": "https://snrt.player.easybroadcast.io/events/73_laayoune_pgagr52",
         "fallback_enabled": true
       }
