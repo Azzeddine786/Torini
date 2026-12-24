@@ -436,7 +436,7 @@
       "name_ar": "أفلام",
       "name_fr": "Aflam TV",
       "logo": "aflam",
-      "stream_url": "https://snrtlive.ma/fr/aflam",
+      "stream_url": "http://37.187.29.146:33311/live/live_tv_marrocow7.m3u8",
       "web_url": "https://snrtlive.ma/fr/aflam",
       "category": "ترفيه",
       "is_snrt": true,
@@ -445,7 +445,7 @@
       "player1": {
         "enabled": true,
         "mode": "auto",
-        "stream_url": "https://snrtlive.ma/fr/aflam",
+        "stream_url": "http://37.187.29.146:33311/live/live_tv_marrocow7.m3u8",
         "web_url": "https://snrtlive.ma/fr/aflam",
         "fallback_enabled": true
       },
